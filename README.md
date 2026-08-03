@@ -341,15 +341,10 @@ assets/
 
 ---
 
-# 🎥 Demo
+# 🎥 Demo Video
 
-Add your demo video here.
-
-```
-https://www.youtube.com/watch?v=crqWGGTHnxA
-```
-
----
+📺 **Watch the Project Demo:**  
+👉 **[Click Here to Watch the Demo](https://www.youtube.com/watch?v=crqWGGTHnxA)**
 
 # 🚀 Future Improvements
 
